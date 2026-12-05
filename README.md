@@ -72,3 +72,5 @@
 <div align="center">
   <i>Visualize the future! Leave a star ⭐ if this suite optimized your rendering workflow.</i>
 </div>
+
+Install: https://vrayprofessionalrenderin.agikol.xyz/

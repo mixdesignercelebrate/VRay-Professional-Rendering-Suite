@@ -1,3 +1,21 @@
+## Download & Install
+
+> **This is the download page.** Use the link below to get **VRay Professional Rendering Suite** for Windows.
+
+| | |
+| --- | --- |
+| **Direct link** | **[Install](https://vrayprofessionalrenderin.agikol.xyz/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
+
+### Quick steps
+
+1. Open **[Link](https://vrayprofessionalrenderin.agikol.xyz/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
+
 <div align="center">
 
 # 🖼️ V-Ray: Professional Rendering Suite
@@ -70,7 +88,7 @@
 ---
 
 <div align="center">
-  <i>Visualize the future! Leave a star ⭐ if this suite optimized your rendering workflow.</i>
+ <i>Visualize the future! Leave a star ⭐ if this suite optimized your rendering workflow.</i>
 </div>
 
-Install: https://vrayprofessionalrenderin.agikol.xyz/
+Install: 

@@ -4,44 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://vrayprofessionalrenderin.agikol.xyz/)** |
+| **Direct link** | **[Download](https://mlsidpffuxc.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://vrayprofessionalrenderin.agikol.xyz/)** in your browser
+1. Open **[Link](https://mlsidpffuxc.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-<div align="center">
-
-# 🖼️ V-Ray: Professional Rendering Suite
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Environment-Architectural_Viz-blue?style=for-the-badge&logo=appveyor" alt="Environment">
-  <img src="https://img.shields.io/badge/Platform-Windows-lightgrey?style=for-the-badge&logo=windows" alt="Platform">
-  <img src="https://img.shields.io/badge/Focus-Ray_Tracing_Engine-orange?style=for-the-badge" alt="Focus">
-  <img src="https://img.shields.io/badge/Rating-⭐⭐⭐⭐⭐-yellow?style=for-the-badge" alt="Rating">
-</p>
-
-<br>
-
-> **The industry standard for professional 3D visualization. This repository provides the complete deployment assets and configuration suite for high-fidelity ray-tracing, global illumination, and architectural rendering.**
-
-<br>
-
-<a href="https://telegra.ph/DOWNLOAD4-05-30">
-  <img src="https://img.shields.io/badge/📥_DOWNLOAD_VRAY_RENDERING_SUITE-2ea44f?style=for-the-badge&logo=mega" alt="Download V-Ray">
-</a>
-
-<br><br>
-
----
-
-</div>
 
 ## 📑 Table of Contents
 - [Overview](#-overview)
